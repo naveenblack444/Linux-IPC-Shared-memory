@@ -112,7 +112,7 @@ int main() {
 }
 ```
 ## OUTPUT
-<img width="1125" height="590" alt="image" src="https://github.com/user-attachments/assets/9a8ee220-48d2-40de-b805-5ec875197aa8" />
+<img width="980" height="612" alt="image" src="https://github.com/user-attachments/assets/3d6ef28b-3895-4012-9e24-dd7005df944d" />
 
 
 # RESULT:
